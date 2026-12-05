@@ -6,7 +6,7 @@ fun main() {
     val f = File("input.txt")
     val input = f.readLines()
 
-    val puzzle = Puzzle.DECEMBER_3_B
+    val puzzle = Puzzle.DECEMBER_5_B
 
     println("Solving input for $puzzle:\n${puzzle.solver(input)}")
 }
@@ -20,4 +20,10 @@ enum class Puzzle(val solver: (List<String>) -> String = { "" }) {
 
     DECEMBER_3_A(::countSquares),
     DECEMBER_3_B(::countPotentiallyRotatedSquares),
+
+    DECEMBER_4_A(::getTotalNumberOfInstructionsToReconstructBarcodes),
+    DECEMBER_4_B(::getTotalNumberOfInstructionsToReconstructLongBarcode),
+
+    DECEMBER_5_A(::sumOfAllPossibleAtMost3PressSequences),
+    DECEMBER_5_B(::sumOfAllPossibleValuesWithUnlimitedPressesButLimitedBy4Digits),
 }
